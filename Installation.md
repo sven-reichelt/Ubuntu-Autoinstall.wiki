@@ -11,14 +11,14 @@ For the short version see the
 
 ## Contents
 
-- [Overview](#overview)
-- [Part 1 – Prepare the ISO files](#part-1--prepare-the-iso-files)
-- [Part 2 – Adjust the configuration (optional)](#part-2--adjust-the-configuration-optional)
-- [Part 3 – Create the VM on VMware ESXi](#part-3--create-the-vm-on-vmware-esxi)
-- [Part 4 – Create the VM on Hyper-V](#part-4--create-the-vm-on-hyper-v)
-- [Part 5 – Start the installation](#part-5--start-the-installation)
-- [Part 6 – First login](#part-6--first-login)
-- [Part 7 – Fetch and run scripts](#part-7--fetch-and-run-scripts)
+- [Overview](#user-content-overview)
+- [Part 1 – Prepare the ISO files](#user-content-part-1--prepare-the-iso-files)
+- [Part 2 – Adjust the configuration (optional)](#user-content-part-2--adjust-the-configuration-optional)
+- [Part 3 – Create the VM on VMware ESXi](#user-content-part-3--create-the-vm-on-vmware-esxi)
+- [Part 4 – Create the VM on Hyper-V](#user-content-part-4--create-the-vm-on-hyper-v)
+- [Part 5 – Start the installation](#user-content-part-5--start-the-installation)
+- [Part 6 – First login](#user-content-part-6--first-login)
+- [Part 7 – Fetch and run scripts](#user-content-part-7--fetch-and-run-scripts)
 
 ---
 
@@ -32,7 +32,7 @@ anything.
 
 The Ubuntu ISO itself is **not** modified. That keeps the setup simple and lets
 you use any 24.04.x or 26.04.x image — but it means one small keystroke is
-needed at the boot menu, see [Part 5](#part-5--start-the-installation).
+needed at the boot menu, see [Part 5](#user-content-part-5--start-the-installation).
 
 **Recommended VM sizing**
 

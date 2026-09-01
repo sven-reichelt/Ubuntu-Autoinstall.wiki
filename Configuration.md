@@ -5,14 +5,14 @@ Everything that shapes the installed system lives in
 the seed ISO — a `seed.iso` downloaded from a release always carries the
 defaults.
 
-- [What can be changed](#what-can-be-changed)
-- [Password and SSH](#password-and-ssh)
-- [Locale, keyboard, timezone](#locale-keyboard-timezone)
-- [Network](#network)
-- [Disk layout and packages](#disk-layout-and-packages)
-- [Changing the user name](#changing-the-user-name)
-- [Adding your own script](#adding-your-own-script)
-- [Running a fork](#running-a-fork)
+- [What can be changed](#user-content-what-can-be-changed)
+- [Password and SSH](#user-content-password-and-ssh)
+- [Locale, keyboard, timezone](#user-content-locale-keyboard-timezone)
+- [Network](#user-content-network)
+- [Disk layout and packages](#user-content-disk-layout-and-packages)
+- [Changing the user name](#user-content-changing-the-user-name)
+- [Adding your own script](#user-content-adding-your-own-script)
+- [Running a fork](#user-content-running-a-fork)
 
 ---
 
@@ -79,7 +79,7 @@ timezone: Europe/London
 
 The keyboard layout also applies to the login console, which matters when a
 password contains special characters. If you get that wrong,
-[`change-password.sh`](Scripts#change-passwordsh) has a plain-text entry mode
+[`change-password.sh`](Scripts#user-content-change-passwordsh) has a plain-text entry mode
 that shows you what actually arrived.
 
 ---
@@ -118,7 +118,7 @@ network:
 
 Note that this hard-codes the interface name, which differs between
 hypervisors. For an already installed system
-[`configure-network.sh`](Scripts#configure-networksh) is the easier route —
+[`configure-network.sh`](Scripts#user-content-configure-networksh) is the easier route —
 it detects the interface and rolls back automatically if the change locks you
 out.
 

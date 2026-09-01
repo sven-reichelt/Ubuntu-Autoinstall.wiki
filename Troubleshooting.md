@@ -2,10 +2,10 @@
 
 Common problems during and after the installation.
 
-- [Installation](#installation)
-- [Network](#network)
-- [Script loader](#script-loader)
-- [Scripts](#scripts)
+- [Installation](#user-content-installation)
+- [Network](#user-content-network)
+- [Script loader](#user-content-script-loader)
+- [Scripts](#user-content-scripts)
 
 ---
 
@@ -22,7 +22,7 @@ The seed data was not found. Check, in this order:
   a manually built ISO with a different label is not recognised as a NoCloud
   datasource.
 - Did you take Way 1 or Way 2 in
-  [Installation → Part 5](Installation#part-5--start-the-installation)?
+  [Installation → Part 5](Installation#user-content-part-5--start-the-installation)?
   Without the `autoinstall` kernel parameter or a `yes` at the prompt, the
   installer runs interactively.
 
@@ -36,7 +36,7 @@ The seed data was not found. Check, in this order:
 ### "Continue with autoinstall?" appears every time
 
 That is expected when the Ubuntu ISO is used unmodified — see
-[Installation → Part 5](Installation#part-5--start-the-installation). Either
+[Installation → Part 5](Installation#user-content-part-5--start-the-installation). Either
 answer `yes` or add the `autoinstall` kernel parameter in GRUB. Remastering the
 Ubuntu ISO to avoid this is deliberately out of scope for this project.
 
@@ -61,7 +61,7 @@ once the security updates are pulled in.
 - Is the VM's network adapter connected to a working switch or port group?
 - On Hyper-V an **Internal** or **Private** switch has no DHCP server — use an
   **External** switch or configure a static IP with
-  [`configure-network.sh`](Scripts#configure-networksh).
+  [`configure-network.sh`](Scripts#user-content-configure-networksh).
 - Check on the VM console:
 
   ```bash
@@ -107,7 +107,7 @@ getent hosts raw.githubusercontent.com    # does DNS resolve?
 curl -I https://raw.githubusercontent.com # is HTTPS reachable?
 ```
 
-Fix the network first ([`configure-network.sh`](Scripts#configure-networksh)
+Fix the network first ([`configure-network.sh`](Scripts#user-content-configure-networksh)
 or your firewall), then run the loader again.
 
 ### get-scripts.sh is missing from the home directory
@@ -115,7 +115,7 @@ or your firewall), then run the loader again.
 The late-command could not copy it. This happens if the seed ISO was built
 without the loader, or if `identity.username` and `TARGET_USER` in `user-data`
 do not match — see
-[Configuration → Changing the user name](Configuration#changing-the-user-name).
+[Configuration → Changing the user name](Configuration#user-content-changing-the-user-name).
 Rebuild the seed ISO after running `./validate.sh`, which checks exactly that.
 
 As a stopgap, fetch the loader directly:

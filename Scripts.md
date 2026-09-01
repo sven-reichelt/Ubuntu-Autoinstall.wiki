@@ -3,13 +3,13 @@
 The installed system carries exactly one script: the loader `get-scripts.sh`.
 Everything else lives in this repository and is downloaded when you ask for it.
 
-- [The script loader](#the-script-loader)
-- [Available scripts](#available-scripts)
-  - [change-password.sh](#change-passwordsh)
-  - [configure-network.sh](#configure-networksh)
-  - [system-update.sh](#system-updatesh)
-  - [install-hfs.sh](#install-hfssh)
-  - [install-unifi-os-server.sh](#install-unifi-os-serversh)
+- [The script loader](#user-content-the-script-loader)
+- [Available scripts](#user-content-available-scripts)
+  - [change-password.sh](#user-content-change-passwordsh)
+  - [configure-network.sh](#user-content-configure-networksh)
+  - [system-update.sh](#user-content-system-updatesh)
+  - [install-hfs.sh](#user-content-install-hfssh)
+  - [install-unifi-os-server.sh](#user-content-install-unifi-os-serversh)
 
 ---
 
@@ -63,7 +63,7 @@ Selection:
 - **Names without the suffix work too:** `sudo ~/get-scripts.sh system-update`.
 
 To point the loader at your own fork, see
-[Configuration → Running a fork](Configuration#running-a-fork).
+[Configuration → Running a fork](Configuration#user-content-running-a-fork).
 
 ---
 
@@ -75,11 +75,11 @@ of duplicated. Where a log makes sense, it is written to `/var/log/`.
 
 | Script | Log | What it does |
 | --- | --- | --- |
-| [`change-password.sh`](#change-passwordsh) | — | Change the password of a local account |
-| [`configure-network.sh`](#configure-networksh) | — | Switch an interface between DHCP and a static IP |
-| [`system-update.sh`](#system-updatesh) | `/var/log/system-update.log` | Update all packages |
-| [`install-hfs.sh`](#install-hfssh) | `/var/log/hfs-install.log` | HFS (HTTP File Server) in Docker |
-| [`install-unifi-os-server.sh`](#install-unifi-os-serversh) | `/var/log/unifi-install.log` | UniFi OS Server via Podman |
+| [`change-password.sh`](#user-content-change-passwordsh) | — | Change the password of a local account |
+| [`configure-network.sh`](#user-content-configure-networksh) | — | Switch an interface between DHCP and a static IP |
+| [`system-update.sh`](#user-content-system-updatesh) | `/var/log/system-update.log` | Update all packages |
+| [`install-hfs.sh`](#user-content-install-hfssh) | `/var/log/hfs-install.log` | HFS (HTTP File Server) in Docker |
+| [`install-unifi-os-server.sh`](#user-content-install-unifi-os-serversh) | `/var/log/unifi-install.log` | UniFi OS Server via Podman |
 
 ---
 
